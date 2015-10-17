@@ -2,8 +2,6 @@
 
 Blockstack Summit 2015
 
-http://www.blockstack.org/summit
-
 September 12, 2015
 D'Agostino Hall
 New York University
@@ -34,15 +32,14 @@ To close out the day, Blockstack Summit 2015 will host a Q&A panel moderated by 
 
 ###Sponsorship
 
+[Chain](http://chain.com)  
+[itBit](http://itbit.com)  
+[Blockchain](http://blockchain.info)  
 [Bitseed](http://bitseed.org/)  
 [Chord](http://trychord.com/)  
 [OB1](http://ob1.io/)  
 [Onename](http://onename.com/)  
 [Tierion](https://tierion.com/)  
 
-Sponsorship opportunities are still available - please contact blockstack@tuta.io if you are interested in sponsoring Blockstack Summit 2015.
-
 ###Code of Conduct  
-All attendees, speakers, and sponsors must adhere to the Blockstack [Code of Conduct](https://github.com/blockstack/blockstack-site/wiki/Blockstack-Event-Code-of-Conduct).  
-
-http://www.blockstack.org/summit
+All attendees, speakers, and sponsors must adhere to the Blockstack [Code of Conduct](https://github.com/blockstack/blockstack-site/wiki/Blockstack-Event-Code-of-Conduct).
