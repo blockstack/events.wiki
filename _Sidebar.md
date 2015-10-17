@@ -2,3 +2,4 @@
 * [[Blockstack Summit NYC 2015]]
   * [[Blockstack Summit NYC 2015 CFP]]
   * [[Blockstack Summit NYC 2015 Lightning Talks]]
+  * [[Insights and Revelations from Blockstack Summit NYC 2015]]
