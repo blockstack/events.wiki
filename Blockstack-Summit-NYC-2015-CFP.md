@@ -42,4 +42,4 @@ To close out the day, Blockstack Summit 2015 will host a Q&A panel moderated by 
 [Tierion](https://tierion.com/)  
 
 ###Code of Conduct  
-All attendees, speakers, and sponsors must adhere to the [Blockstack Event Code of Conduct](https://github.com/blockstack/blockstack-site/wiki/Blockstack-Event-Code-of-Conduct).
+All attendees, speakers, and sponsors must adhere to the [Blockstack Event Code of Conduct](https://github.com/blockstack/events/wiki/Blockstack-Event-Code-of-Conduct).
