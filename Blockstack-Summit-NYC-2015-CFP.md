@@ -10,17 +10,17 @@ New York, NY
 
 You are invited to participate in Blockstack Summit 2015, hosted by NYU Professor Lakshmi Subramanian at New York University in New York City on September 12, 2015. This is the first community event of Blockstack, a community whose mission is to create a common infrastructure stack for decentralized application development. This event will bring together researchers and developers from industry, academia, and open source projects to discuss topics such as:  
 
-Distributed hash tables  
-Blockchain scalability  
-Decentralized identity  
-Secure messaging  
-Smart contracts  
-Decentralized storage  
-Peer-to-peer reputation  
-Electronic voting  
-Peer-to-peer markets  
-Autonomous organizations  
-Blockstack governance  
+- Distributed hash tables  
+- Blockchain scalability  
+- Decentralized identity  
+- Secure messaging  
+- Smart contracts  
+- Decentralized storage  
+- Peer-to-peer reputation  
+- Electronic voting  
+- Peer-to-peer markets  
+- Autonomous organizations  
+- Blockstack governance  
 
 ###Event Overview
 
