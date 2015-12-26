@@ -1,7 +1,4 @@
-Q&A Panel
-
 Moderator: JP Singh
-
 Panelists: Albert Wenger ([USV](http://usv.com)), Jalak Jobanputra ([Future/Perfect](http://futureperfectventures.com/home/)), Naval Ravikant ([AngelList](https://angel.co)), William Mougayar ([Startup Management](http://startupmanagement.org))
 
 Let's Talk Bitcoin E250 - Blockstack Summit Q&A Panel MP3: https://drive.google.com/file/d/0B9y3jVKU_JO4NU9lYzdKdzR3WGM/view?usp=sharing
