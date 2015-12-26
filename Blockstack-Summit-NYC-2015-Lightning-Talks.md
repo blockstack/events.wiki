@@ -8,7 +8,7 @@ Chainpoint | Wayne Vaughan | Tierion
 Bitcoin full node hardware | Jay Feldis | Bitseed
 Group Income: Voluntary Blockchain-Powered Basic Income | Greg Slepak | okTurtles
 Shared registry of creative works | Christopher Allen | Creativework.info
-Canonical Content Identifiers | Jesse Walden | Mine
+Canonical Content Identifiers | Denis Nazarov | Mine
 Open Bazaar | Chris Pacia | OB1
 IPFS | Juan Benet | IPFS
 ZeroNet | John Light | P2P Connects Us
