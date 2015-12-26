@@ -7,7 +7,7 @@ Open Bitcoin Privacy Project | Kristov Atlas | Open Bitcoin Privacy Project
 Chainpoint | Wayne Vaughan | Tierion
 Bitcoin full node hardware | Jay Feldis | Bitseed
 Group Income: Voluntary Blockchain-Powered Basic Income | Greg Slepak | okTurtles
-Shared registry of creative works | Christopher Allen | Creativework.info
+[Shared registry of creative works](http://slides.com/christophera/creativeworkinfo) | Christopher Allen | Creativework.info
 Canonical Content Identifiers | Denis Nazarov | Mine
 Open Bazaar | Chris Pacia | OB1
 IPFS | Juan Benet | IPFS
